@@ -1,0 +1,65 @@
+# .NET / Visual Studio Build Outputs
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio & IDE Temporary / User Files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.rsuser
+*.DotSettings.user
+UpgradeLog*.XML
+_UpgradeReport_Files/
+
+# NuGet & Package Caches
+*.nupkg
+*.snupkg
+[Pp]ackages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+node_modules/
+
+# Test, Coverage & Profiling Results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.coverage
+*.coveragexml
+*.trx
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pfx
+*.key
+*.pem
+appsettings.Development.json
+appsettings.Local.json
+
+# OS & Temporary Files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
